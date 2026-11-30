@@ -5,7 +5,7 @@ const profileData = {
   title: "Full-Stack Software Engineer",
   summary:
     "Detail-oriented software engineer interested in building reliable, maintainable applications. Experienced in applying programming fundamentals and system design principles to improve user experience and operational efficiency. Enjoys learning new technologies and collaborating with teams to solve challenging problems.",
-  location: "City, Country",
+  location: "Manama, Bahrain",
   email: "hello@example.com",
   linkedin: "https://www.linkedin.com/in/example-profile",
   github: "https://github.com/example-user",
