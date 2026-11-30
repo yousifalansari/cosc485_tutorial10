@@ -1,14 +1,13 @@
 // app.js - CV data and hash-based SPA router
-// Contact details and external destinations below are boilerplate placeholders.
 const profileData = {
   name: "Yousif Alansari",
   title: "Full-Stack Software Engineer",
   summary:
     "Detail-oriented software engineer interested in building reliable, maintainable applications. Experienced in applying programming fundamentals and system design principles to improve user experience and operational efficiency. Enjoys learning new technologies and collaborating with teams to solve challenging problems.",
-  location: "Manama, Bahrain",
-  email: "hello@example.com",
-  linkedin: "https://www.linkedin.com/in/example-profile",
-  github: "https://github.com/example-user",
+  location: "City, Country",
+  email: "alansariyousif@outlook.com",
+  linkedin: "https://www.linkedin.com/in/yousifalansari/",
+  github: "https://github.com/yousifalansari",
   skills: [
     "JavaScript", "Python", "Java", "HTML", "CSS", "PHP", "SQL", "NoSQL",
     "PostgreSQL", "MongoDB", "Firebase", "MySQL", "Express.js", "Node.js",
@@ -34,7 +33,7 @@ const profileData = {
       period: "July 2025 - December 2025",
       description: [
         "Completed an immersive software engineering bootcamp and developed capstone and bootcamp projects.",
-        "Worked on InFlow, Share-A-Ride, and Memory Match Challenge. Project repository links are placeholders until replaced with public URLs.",
+        "Worked on InFlow, Share-A-Ride, and Memory Match Challenge as part of the bootcamp.",
       ],
     },
   ],
@@ -44,21 +43,21 @@ const profileData = {
       type: "Capstone Project",
       techStack: ["Software Engineering", "Web Application"],
       description: "A comprehensive invoice and quote management system.",
-      link: "https://github.com/example-user/inflow",
+      link: "https://github.com/yousifalansari/InFlow-BE",
     },
     {
       name: "Share-A-Ride",
       type: "Bootcamp Project",
       techStack: ["JavaScript", "Web Application"],
       description: "A community ride-sharing app where drivers create ride offers and passengers book available seats.",
-      link: "https://github.com/example-user/share-a-ride",
+      link: "https://github.com/yousifalansari/share-a-ride",
     },
     {
       name: "Memory Match Challenge",
       type: "Bootcamp Project",
       techStack: ["JavaScript", "Game"],
       description: "A memory game built around matching cards.",
-      link: "https://github.com/example-user/memory-match-challenge",
+      link: "https://github.com/yousifalansari/memory-game",
     },
   ],
   education: [
@@ -124,7 +123,7 @@ function renderProjects() {
       <div class="card-grid">${profileData.projects.map(proj => `
         <article class="card"><p class="eyebrow">${proj.type}</p><h3>${proj.name}</h3><p>${proj.description}</p>
           <div>${proj.techStack.map(tag => `<span class="tag">${tag}</span>`).join("")}</div>
-          <p><a class="text-link" href="${proj.link}" target="_blank" rel="noopener noreferrer">Project repository (placeholder) ↗</a></p>
+          <p><a class="text-link" href="${proj.link}" target="_blank" rel="noopener noreferrer">View repository ↗</a></p>
         </article>`).join("")}</div>
     </section>`;
 }
@@ -141,10 +140,10 @@ function renderEducation() {
 function renderContact() {
   app.innerHTML = `
     <section class="section">
-      <div class="section-heading"><p class="eyebrow">Say hello</p><h1>Contact Me</h1><p>Use the demo form below. Contact details and social links shown here are placeholders.</p></div>
+      <div class="section-heading"><p class="eyebrow">Say hello</p><h1>Contact Me</h1><p>Use the demo form below to get in touch.</p></div>
       <p><strong>Email:</strong> <a class="text-link" href="mailto:${profileData.email}">${profileData.email}</a></p>
-      <p><strong>LinkedIn:</strong> <a class="text-link" href="${profileData.linkedin}" target="_blank" rel="noopener noreferrer">Placeholder profile</a></p>
-      <p><strong>GitHub:</strong> <a class="text-link" href="${profileData.github}" target="_blank" rel="noopener noreferrer">Placeholder profile</a></p>
+      <p><strong>LinkedIn:</strong> <a class="text-link" href="${profileData.linkedin}" target="_blank" rel="noopener noreferrer">linkedin.com/in/yousifalansari</a></p>
+      <p><strong>GitHub:</strong> <a class="text-link" href="${profileData.github}" target="_blank" rel="noopener noreferrer">github.com/yousifalansari</a></p>
       <form class="contact-form" onsubmit="handleContactSubmit(event)">
         <label for="name">Name</label><input id="name" name="name" autocomplete="name" required />
         <label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required />
